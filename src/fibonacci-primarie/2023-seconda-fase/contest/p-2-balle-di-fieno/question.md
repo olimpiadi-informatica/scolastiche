@@ -4,7 +4,11 @@ Bunny è all’ingresso del fienile della fattoria Fibonacci, e davanti a lui ci
 
 In quali di queste situazioni Bunny riesce ad uscire dal fienile?
 
-![opzione1](opzioni.asy)
+![opzione1](opzione1.asy)
+
+![opzione2](opzione2.asy)
+
+![opzione3](opzione3.asy)
 
 Risposte:
 
